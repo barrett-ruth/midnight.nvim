@@ -22,16 +22,6 @@ With vim.pack (Neovim 0.12+): >lua
 <
 
 ==============================================================================
-MIGRATION                                                 *midnight-migration*
-
-midnight.nvim will be removed from GitHub on October 31, 2026. Update your
-plugin source to Forgejo: >lua
-    vim.pack.add({
-      'https://forge.barrettruth.com/barrettruth/midnight.nvim',
-    })
-<
-
-==============================================================================
 COLORSCHEMES                                           *midnight-colorschemes*
 
 :colorscheme midnight                                              *:midnight*
